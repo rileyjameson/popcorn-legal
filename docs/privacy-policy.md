@@ -1,5 +1,3 @@
-# Popcorn Privacy Policy
-
 Effective date: March 10, 2026
 
 ## Overview
